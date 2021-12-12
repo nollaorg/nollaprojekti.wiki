@@ -1,4 +1,4 @@
-Welcome to the nollaprojekti wiki!
+# Welcome to the nollaprojekti wiki!
 
 Tech stack:
 
