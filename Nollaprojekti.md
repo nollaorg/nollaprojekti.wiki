@@ -1,11 +1,10 @@
 # Welcome to the nollaprojekti wiki!
 
 Tech stack:
-
-React - APP based
-Pulumi - Infrastructure as code
-AWS - Cloud Service
-PostgreSQL - Backend
+React APP based
+Pulumi Infrastructure as code
+AWS Cloud Service
+PostgreSQL Backend
 
 App:
 
