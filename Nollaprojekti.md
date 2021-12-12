@@ -1,8 +1,10 @@
 # Welcome to the nollaprojekti wiki!
-**Tech stack:**
+## Framework for the project
+### **Tech stack:**
 * **React**: Frontend
 * **PostgreSQL**: Backend
 * **Terraform**: Infrastructure as code
 * **AWS**: Cloud Service
-**App:**
+
+### **App:**
 * Copy of Strong Android gym app
