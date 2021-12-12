@@ -9,4 +9,4 @@ PostgreSQL - Backend
 
 App:
 
-Copy of Strong Android gym app 
+Copy of Strong Android gym app
